@@ -1,12 +1,14 @@
 # Delivery Performance and Customer Satisfaction
 
+See how customer ratings differ between on-time and late orders.
+
+![Power BI dashboard showing late deliveries and customer review scores from the Olist marketplace sample](assets/dashboard.jpg)
+
 **Operations analytics · Power BI, DAX, SQL · January 2017 to August 2018**
 
-How do customer reviews differ when marketplace orders arrive after their promised delivery date? The study uses order, review, and state data from the public Olist marketplace sample.
+The study uses order, review, and state data from the public Olist marketplace sample.
 
 [Website case study](https://aalaklabi.com/en/work/delivery-reviews/) · [Interactive dashboard](https://aalaklabi.com/dashboards/delivery-reviews/)
-
-![Published Power BI web dashboard for delivery performance and customer reviews](assets/dashboard.jpg)
 
 ## Results and KPI definitions
 
